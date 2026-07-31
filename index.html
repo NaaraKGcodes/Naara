@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="NAARA — pregnancy shopping & baby sets delivered. We help you shop while you focus on resting and preparing." />
+  <title>NAARA — Pregnancy & Baby Shopping</title>
+
+  <!-- Optional: use a web font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#" aria-label="NAARA home">
+        <h1>NAARA</h1>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Relax — we'll shop for you</h2>
+          <p>
+            NAARA removes the stress of market runs while you're pregnant. We hand-pick every baby set and accessory so nothing is missed.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#services">See Services</a>
+            <a class="btn" href="#contact">Contact Us</a>
+          </div>
+        </div>
+
+        <div class="hero-image" aria-hidden="true">
+          <!-- Responsive hero image (use images/hero-*.webp and images/hero-*.jpg in your project) -->
+          <picture>
+            <source type="image/webp" srcset="images/hero-800.webp 800w, images/hero-1200.webp 1200w" />
+            <source type="image/jpeg" srcset="images/hero-800.jpg 800w, images/hero-1200.jpg 1200w" />
+            <img src="images/hero-1200.jpg" alt="Neatly arranged baby gift set on a soft blanket" loading="lazy" width="1200" height="800" />
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About NAARA</h2>
+      <p class="lead">
+        We convert perceived stress into joy. We help you shop for complete baby sets and accessories so you can focus on yourself.
+      </p>
+    </section>
+
+    <section id="services" class="container services">
+      <h2>Our Services</h2>
+
+      <ul class="services-list">
+        <li>Baby showers planning & supplies</li>
+        <li>Baby clothing & bundles</li>
+        <li>Bathing kits & toiletries</li>
+        <li>Custom baby gift sets</li>
+      </ul>
+
+      <div class="features-grid">
+        <article class="feature">
+          <img src="images/feature-quality.jpg" alt="Folded baby clothes to illustrate quality selection" loading="lazy" width="400" height="300" />
+          <h3>Quality Selection</h3>
+          <p>We source high-quality, safe baby items from trusted vendors.</p>
+        </article>
+        <article class="feature">
+          <img src="images/feature-packing.jpg" alt="Careful packing of a baby set" loading="lazy" width="400" height="300" />
+          <h3>Careful Packing</h3>
+          <p>Each set is inspected and packed with care before delivery.</p>
+        </article>
+        <article class="feature">
+          <img src="images/feature-support.jpg" alt="Customer support conversation" loading="lazy" width="400" height="300" />
+          <h3>Personalized Support</h3>
+          <p>We help you choose based on your needs and budget.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="cards-section container">
+      <div class="cards-grid">
+        <div class="card">
+          <img src="images/card-1.jpg" alt="Baby clothing bundle example" loading="lazy" width="400" height="300" />
+        </div>
+        <div class="card">
+          <img src="images/card-2.jpg" alt="Bathing kit and toiletries example" loading="lazy" width="400" height="300" />
+        </div>
+        <div class="card">
+          <img src="images/card-3.jpg" alt="Custom gift set with ribbon" loading="lazy" width="400" height="300" />
+        </div>
+        <div class="card">
+          <img src="images/card-4.jpg" alt="Soft baby blanket and toys" loading="lazy" width="400" height="300" />
+        </div>
+        <div class="card">
+          <img src="images/card-5.jpg" alt="Cute newborn outfit laid out" loading="lazy" width="400" height="300" />
+        </div>
+        <div class="card">
+          <img src="images/card-6.jpg" alt="Gift wrapping close-up" loading="lazy" width="400" height="300" />
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact Us</h2>
+      <p>If you'd like help picking a set or placing an order, send us a message.</p>
+
+      <form class="contact-form" action="#" method="post" novalidate>
+        <label for="name">Full name</label>
+        <input id="name" name="name" type="text" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Tell us what you need"></textarea>
+
+        <div class="form-row">
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <button class="btn btn-ghost" type="reset">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>&copy; <span id="year"></span> NAARA — All rights reserved.</small>
+      <nav aria-label="Footer">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+    </div>
+  </footer>               
+
+  <script>
+    // small enhancement: set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+
+</html>
